@@ -1,0 +1,28 @@
+{
+  "name": "docsync",
+  "version": "1.0.0",
+  "description": "Collaborative wiki/document backend with MongoDB, OCC, full-text search, and analytics",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "migrate": "node scripts/migrate_author_schema.js"
+  },
+  "keywords": [
+    "mongodb",
+    "document-store",
+    "wiki",
+    "occ",
+    "full-text-search"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0",
+    "winston": "^3.17.0"
+  }
+}
